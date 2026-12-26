@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- picciolo -->
+    <path
+        android:fillColor="#8A5A44"
+        android:pathData="M53,36 C53,32 54,29 56.5,26.5 L58.5,28 C56.5,30.5 56,33 56,36 Z" />
+    <!-- foglia -->
+    <path
+        android:fillColor="#6FB592"
+        android:pathData="M57,31 C59,24 66,21 73,22 C71,29 65,33 57,31 Z" />
+    <!-- mela -->
+    <path
+        android:fillColor="#E8688D"
+        android:pathData="M54,38 C49,34 40,33.5 35,39 C29.5,45 30,56 34,64 C38,72 44,79 50,79 C52,79 53,78 54,78 C55,78 56,79 58,79 C64,79 70,72 74,64 C78,56 78.5,45 73,39 C68,33.5 59,34 54,38 Z" />
+    <!-- riflesso -->
+    <path
+        android:fillColor="#F7A8BE"
+        android:pathData="M40,46 C41.5,42.5 45,41 48,41.5 C45.5,43.5 43.5,46.5 42.5,50 C41.5,50 39.5,48.5 40,46 Z" />
+    <!-- cuoricino -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,67 C50,63.5 46,61 46,57.5 C46,55.2 47.8,53.5 50,53.5 C51.7,53.5 53.2,54.5 54,56 C54.8,54.5 56.3,53.5 58,53.5 C60.2,53.5 62,55.2 62,57.5 C62,61 58,63.5 54,67 Z" />
+</vector>
